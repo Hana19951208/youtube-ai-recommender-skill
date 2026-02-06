@@ -1,0 +1,32 @@
+youtube:
+  search_period_days: 180
+  max_search_results: 100
+  min_duration_minutes: 15
+  max_duration_minutes: 120
+  default_keywords:
+    - "Artificial Intelligence"
+    - "Machine Learning"
+    - "Large Language Models"
+    - "Generative AI"
+    - "AI Agents"
+    - "Neural Networks"
+
+llm:
+  primary_model: "ZhipuAI/GLM-4.7-Flash"
+  backup_model: "gemini-2.0-flash"
+  modelscope_base_url: "https://api-inference.modelscope.cn/v1"
+  max_tokens: 8192
+  temperature: 0.7
+
+paths:
+  history_file: "data/history.json"
+  ai_channels_file: "data/ai_channels.json"
+  output_dir: "output"
+  log_file: "output/app.log"
+  prompts_dir: "prompts"
+
+logging:
+  level: "INFO"
+  format: "%(asctime)s - %(name)s - %(levelname)s - %(message)s"
+  backup_count: 5
+  max_bytes: 10485760 # 10MB

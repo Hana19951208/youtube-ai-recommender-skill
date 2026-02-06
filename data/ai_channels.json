@@ -1,0 +1,13 @@
+[
+  {"id": "UCbfYPyITQ-7l4upoX8nvctg", "name": "Two Minute Papers", "category": "Paper Review"},
+  {"id": "UCkw4JCwteGrDHIsyIIKo4tQ", "name": "Lex Fridman", "category": "Interview"},
+  {"id": "UCfzlCWGWYyIQ0aLC5w48gBQ", "name": "Yannic Kilcher", "category": "Deep Dive"},
+  {"id": "UCbXgNpp0jedKWcQiULLbDTA", "name": "Andrej Karpathy", "category": "Technical"},
+  {"id": "UCcIXc5mJsHVYTZR1maL5l9w", "name": "DeepLearning.AI", "category": "Education"},
+  {"id": "UC7_gcs09iThXybpVgjHZ_7g", "name": "AI Explained", "category": "News & Analysis"},
+  {"id": "UCZHmQk67mSJgfCCTn7xBfew", "name": "Sentdex", "category": "Coding"},
+  {"id": "UCYO_jab_esuFRV4b17AJtAw", "name": "3Blue1Brown", "category": "Math Foundation"},
+  {"id": "UCjOl2AU7WLmNwSEBJhgipFg", "name": "Jordan Harrod", "category": "Neuroengineering"},
+  {"id": "UCq6Xkhx5Tz49SBbvCsmntrQ", "name": "ColdFusion", "category": "Business/Tech Trends"},
+  {"id": "UCsXVk37bltHxD1rDPwtNM8Q", "name": "Kurzgesagt", "category": "Science"}
+]
